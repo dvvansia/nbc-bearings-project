@@ -28,9 +28,9 @@ This project automated bearing defect detection in manufacturing using convoluti
 
 ```
 nbc-bearings-project/
-├── index.html          # Brutalist portfolio website
+├── index.html          # Project web page (GitHub Pages)
 ├── README.md           # Project documentation
-└── assets/             # Images, diagrams (future)
+└── LICENSE
 ```
 
 ## Research Publication
@@ -56,8 +56,8 @@ MSc Space Sciences and Technologies, University of Bremen
 BE Instrumentation and Control Engineering, LDCE, GTU  
 
 GitHub: [@dvvansia](https://github.com/dvvansia)  
-LinkedIn: [Profile](https://linkedin.com/in/dhruvraj-vansia)
+LinkedIn: [Profile](https://www.linkedin.com/in/dhruvrajsinh-vansia1805/)
 
 ## License
 
-This portfolio is for educational and professional demonstration purposes.
+MIT, see [LICENSE](LICENSE).
